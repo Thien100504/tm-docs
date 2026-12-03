@@ -13,3 +13,26 @@
   --vp-c-brand-1: #8b7dff;
   --vp-c-brand-2: #7466ff;
 }
+
+/* Space for the scrollbar is always kept: opening search locks the page's
+   scrolling, and without this the page jumped sideways by the scrollbar's width */
+html {
+  scrollbar-gutter: stable;
+}
+
+/* Going between the guide and the app (same site, separate pages) fades
+   across instead of flashing white */
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.25s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+}

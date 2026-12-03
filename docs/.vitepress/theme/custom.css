@@ -1,0 +1,15 @@
+/* TaskFlow's violet, like the app */
+:root {
+  --vp-c-brand-1: #6d5dfc;
+  --vp-c-brand-2: #5a4af0;
+  --vp-c-brand-3: #4b3bd8;
+  --vp-c-brand-soft: rgba(109, 93, 252, 0.14);
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #ff3b30, #ff9500, #34c759, #007aff, #af52de);
+  --vp-home-hero-image-background-image: linear-gradient(-45deg, #6d5dfc 40%, #00c7be 60%);
+  --vp-home-hero-image-filter: blur(56px);
+}
+.dark {
+  --vp-c-brand-1: #8b7dff;
+  --vp-c-brand-2: #7466ff;
+}

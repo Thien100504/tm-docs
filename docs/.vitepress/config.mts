@@ -5,7 +5,7 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   base: '/docs/',
   title: 'TaskFlow',
-  description: 'Hướng dẫn sử dụng TaskFlow — quản lý dự án có trợ lý AI',
+  description: 'Hướng dẫn sử dụng TaskFlow',
   cleanUrls: true,
   head: [['link', { rel: 'icon', href: '/docs/logo.svg', type: 'image/svg+xml' }]],
 

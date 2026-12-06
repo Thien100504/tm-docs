@@ -34,3 +34,7 @@ The docs share their origin with the app, so the image sends a strict Content-Se
 
 CI builds the image for amd64 and arm64 and publishes `ghcr.io/thien100504/tm-docs` on `main` (`sha-…`) and on version tags (`vX.Y.Z`, `latest`).
 Branches follow the other repos: work on feature branches, PR into `develop`, release `develop` → `main`.
+
+## License
+
+[MIT](LICENSE) © 2026 Võ Minh Thiện
